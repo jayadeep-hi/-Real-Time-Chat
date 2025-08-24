@@ -1,3 +1,15 @@
+COMPANY: CODETECH IT SOLUTIONS
+
+NAME: JAYADEEP LOKAVARAPU
+
+INTERN ID: CT04DZ1341
+
+DOMAIN: WEB DEVELOPMENT
+
+DURATION:4 WEEKS
+
+MENTOR: NEELA SONTOSH
+
 # Real-Time Chat Application
 
 A modern, real-time chat application built with Node.js, Express, Socket.IO, and vanilla JavaScript. This application demonstrates real-time communication using WebSocket technology.
